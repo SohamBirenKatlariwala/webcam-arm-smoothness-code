@@ -1,0 +1,10 @@
+python 3.12.3
+platform Windows-11-10.0.26300-SP0
+numpy 2.3.3
+scipy 1.17.1
+pandas 2.3.3
+sklearn 1.8.0
+cv2 4.13.0
+mediapipe 0.10.35
+statsmodels 0.14.6
+matplotlib 3.10.9

@@ -1,0 +1,11 @@
+numpy==2.3.3
+scipy==1.17.1
+pandas==2.3.3
+scikit-learn==1.8.0
+statsmodels==0.14.6
+matplotlib==3.10.9
+opencv-python==4.13.0.92
+mediapipe==0.10.35
+pillow==12.3.0
+rtmlib==0.0.16
+onnxruntime==1.31.0

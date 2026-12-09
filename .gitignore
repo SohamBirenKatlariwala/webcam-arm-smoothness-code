@@ -1,0 +1,12 @@
+data/*/*
+!data/*/*.txt
+!data/*/*.tsv
+!data/*/*.json
+models/*.task
+results/**/*.npz
+results/**/*.mp4
+*.log
+__pycache__/
+*.pyc
+figures/**/*.pdf
+figures/**/*.png
